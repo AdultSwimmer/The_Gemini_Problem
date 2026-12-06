@@ -1,7 +1,7 @@
 ﻿# Google / Gemini Evidence Archive
 
 **Public research record**
-**Last updated: 26 August 2026**
+**Last updated: 5 December 2026**
 
 This repository preserves primary source materials related to a specific Gemini conversation and subsequent Google My Activity and interface records from 25–26 August 2026, along with related follow-up sessions.
 
@@ -42,6 +42,8 @@ Methodological changes are recorded in:
 
 | File                                    | Description                                                            |
 | --------------------------------------- | ---------------------------------------------------------------------- |
+| `GEMINI-FULL-EXCHANGE-2026-12-05.md`    | Verbatim speaker-attributed transcript of the full Gemini exchange     |
+| `GEMINI-FULL-EXCHANGE-2026-12-05.txt`  | Plain-text copy of the same transcript                                 |
 | `GEMINI-ADMITS.docx`                    | Preserved primary transcript                                           |
 | `GEMINI-ADMITS.txt`                     | Plain-text version of the same transcript                              |
 | `Gemini-Original.docx`                  | Additional preserved copy of the conversation                          |
