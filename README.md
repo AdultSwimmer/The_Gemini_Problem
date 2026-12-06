@@ -11,6 +11,10 @@ This repository preserves primary source materials related to a specific Gemini 
 
 This repository does **not** claim to have established the cause of every anomaly documented here. Its purpose is to preserve the evidence, document provenance, and distinguish direct observation from interpretation.
 
+## Latest Primary Transcript
+
+**Full Gemini exchange (5 December 2026):** [Markdown transcript](evidence/transcripts/GEMINI-FULL-EXCHANGE-2026-12-05.md) · [Plain-text transcript](evidence/transcripts/GEMINI-FULL-EXCHANGE-2026-12-05.txt)
+
 ---
 
 # Controlling Methodology
