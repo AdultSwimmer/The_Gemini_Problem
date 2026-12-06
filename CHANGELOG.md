@@ -12,6 +12,16 @@ Primary source files are not retroactively rewritten to match later interpretati
 
 ---
 
+## 2026-12-06
+
+### Google AI Mode exchange added
+
+Added `evidence/transcripts/GOOGLE-AI-MODE-EXCHANGE-2026-12-06.md` and `evidence/transcripts/GOOGLE-AI-MODE-EXCHANGE-2026-12-06.txt`, preserving the supplied exchange and displayed search-result snippets with `Anthony:` and `Google:` labels. The date is the documentation date; the original exchange date is unknown. The final request to the present assistant and trailing search-box text were excluded. The transcript is presented as questions and model responses, not as evidence that Anthony endorsed Google's descriptions or political framing.
+
+Added `docs/GOOGLE-AI-MODE-EXCHANGE-SOURCE-NOTE-2026-12-06.md` as separate editorial analysis responding to the opening request for sources. It distinguishes claims supported by checked references from unsupported assertions and interpretation.
+
+---
+
 ## 2026-12-05
 
 ### Full Gemini exchange added as a primary transcript

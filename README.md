@@ -1,9 +1,9 @@
 ﻿# Google / Gemini Evidence Archive
 
 **Public research record**
-**Last updated: 5 December 2026**
+**Last updated: 6 December 2026**
 
-This repository preserves primary source materials related to a specific Gemini conversation and subsequent Google My Activity and interface records from 25–26 August 2026, along with related follow-up sessions.
+This repository preserves primary source materials related to a specific Gemini conversation and subsequent Google My Activity and interface records from 25–26 August 2026, along with related follow-up sessions. It also preserves a Google AI Mode exchange documented on 6 December 2026; the original exchange date is unknown.
 
 ## Purpose
 
@@ -12,6 +12,8 @@ This repository preserves primary source materials related to a specific Gemini 
 This repository does **not** claim to have established the cause of every anomaly documented here. Its purpose is to preserve the evidence, document provenance, and distinguish direct observation from interpretation.
 
 ## Latest Primary Transcript
+
+**Google AI Mode exchange (documented 6 December 2026; original date unknown):** [Markdown transcript](evidence/transcripts/GOOGLE-AI-MODE-EXCHANGE-2026-12-06.md) · [Plain-text transcript](evidence/transcripts/GOOGLE-AI-MODE-EXCHANGE-2026-12-06.txt) · [Editorial source note](docs/GOOGLE-AI-MODE-EXCHANGE-SOURCE-NOTE-2026-12-06.md)
 
 **Full Gemini exchange (5 December 2026):** [Markdown transcript](evidence/transcripts/GEMINI-FULL-EXCHANGE-2026-12-05.md) · [Plain-text transcript](evidence/transcripts/GEMINI-FULL-EXCHANGE-2026-12-05.txt)
 
@@ -46,6 +48,8 @@ Methodological changes are recorded in:
 
 | File                                    | Description                                                            |
 | --------------------------------------- | ---------------------------------------------------------------------- |
+| `GOOGLE-AI-MODE-EXCHANGE-2026-12-06.md` | Verbatim Google AI Mode exchange; original date unknown                 |
+| `GOOGLE-AI-MODE-EXCHANGE-2026-12-06.txt` | Plain-text copy of the same exchange                                    |
 | `GEMINI-FULL-EXCHANGE-2026-12-05.md`    | Verbatim speaker-attributed transcript of the full Gemini exchange     |
 | `GEMINI-FULL-EXCHANGE-2026-12-05.txt`  | Plain-text copy of the same transcript                                 |
 | `GEMINI-ADMITS.docx`                    | Preserved primary transcript                                           |
@@ -126,6 +130,7 @@ Examples include:
 * Related notes
 * Analytical summaries
 * Cross-model comparisons
+* `docs/GOOGLE-AI-MODE-EXCHANGE-SOURCE-NOTE-2026-12-06.md`
 
 Interpretive material remains useful for analysis but must remain distinguishable from the underlying artifacts.
 
