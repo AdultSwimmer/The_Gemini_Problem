@@ -12,6 +12,14 @@ Primary source files are not retroactively rewritten to match later interpretati
 
 ---
 
+## 2026-12-05
+
+### Full Gemini exchange added as a primary transcript
+
+Added `evidence/transcripts/GEMINI-FULL-EXCHANGE-2026-12-05.md` and `evidence/transcripts/GEMINI-FULL-EXCHANGE-2026-12-05.txt`, preserving the exchange wording with `Anthony:` and `Google:` speaker labels. The standalone “Try without personalization” UI entries and search/source cards are retained. The final formatting request was excluded.
+
+---
+
 ## 2026-08-25
 
 ### Methodological clarification: Controlling Chronology Standard
